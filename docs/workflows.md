@@ -16,4 +16,8 @@ Offer (sound + full-screen) → accept/decline with location → on-the-way map/
 
 Attendance check-in/out, live location while on duty, team, leaves, lunch break, earnings, shop, social, training, certificates, support, EN/HI/Hinglish.
 
-Native ringing on Android was a Flutter plugin (`booking_alert_native`). Expo rebuild should use a foreground notification + full-screen intent equivalent; document if a native module is still required.
+## Implemented in this rebuild
+
+OTP login, verification gating, hub check-in/out, offer accept/decline, job lifecycle (on the way → arrived → start OTP → complete), before/after photo attach (Spaces or documented dev placeholder), leave requests.
+
+Live Maps navigation and native ringing: BLOCKED BY CREDENTIAL / native module. Selfie capture: placeholder until camera polish.
