@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Jiffit Hero",
+    "slug": "jiffit-hero-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/JiffitAppIcon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "jiffit-hero",
+    "splash": {
+      "image": "./assets/images/JiffitLogo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#803BA3"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.jiffit.jiffitHeroApp"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/JiffitAppIcon.png",
+        "backgroundColor": "#803BA3"
+      },
+      "package": "com.jiffit.jiffit_hero_app"
+    }
+  }
+}
