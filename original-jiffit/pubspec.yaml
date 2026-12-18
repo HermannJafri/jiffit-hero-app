@@ -1,0 +1,100 @@
+name: jiffit_hero_app
+description: "Jiffit Hero App — field service worker mobile application"
+publish_to: 'none'
+
+version: 1.0.16+1032
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+
+  # Navigation
+  go_router: ^14.6.2
+
+  # HTTP
+  dio: ^5.8.0+1
+
+  # Local storage
+  shared_preferences: ^2.3.4
+  # SECURITY: JWT access/refresh tokens are kept in the Android Keystore /
+  # iOS Keychain, never in plaintext SharedPreferences (see
+  # lib/core/secure_token_storage.dart).
+  flutter_secure_storage: ^9.2.4
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.5
+
+  # UI
+  cupertino_icons: ^1.0.8
+  pin_code_fields: ^8.0.1
+  cached_network_image: ^3.4.1
+
+  # Maps + Navigation
+  url_launcher: ^6.3.1
+  package_info_plus: ^8.0.0
+
+  # Location + Camera
+  geolocator: ^13.0.2
+  image_picker: ^1.1.2
+  permission_handler: ^11.4.0
+  vibration: ^2.0.0
+  app_settings: ^5.1.1
+
+  # Firebase + push alerts
+  firebase_core: ^3.13.0
+  firebase_messaging: ^15.2.5
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.1
+  audioplayers: ^6.1.0
+  booking_alert_native:
+    path: packages/booking_alert_native
+
+  # Real-time
+  socket_io_client: ^3.0.2
+
+  # Sharing
+  share_plus: ^10.1.4
+
+  # Video
+  video_player: ^2.9.2
+
+  # Utils
+  intl: ^0.20.2
+  qr_flutter: ^4.1.0
+  webview_flutter: ^4.14.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^2.6.2
+  build_runner: ^2.4.14
+  flutter_launcher_icons: ^0.14.3
+
+# The plain icon: the Jiffit mark on white. The festive (Brahmastra / Diwali,
+# Oct 2026) artwork is still in assets/icon/ for another season: point
+# image_path at hero_icon_festive.png and add back adaptive_icon_background
+# "#F0A202", adaptive_icon_foreground hero_icon_festive_foreground.png and
+# adaptive_icon_foreground_inset 17. Regenerate with
+# `dart run flutter_launcher_icons`.
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/JiffitAppIcon.png"
+  min_sdk_android: 21
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/brand/
+    - assets/icons/
+    - assets/sounds/

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The offer splash poster's average edge yellow (_posterField in
+         lib/features/auth/screens/splash_screen.dart). The native launch
+         window is this one flat colour with no icon, so opening the app goes
+         straight onto the poster rather than a white screen first. -->
+    <color name="splash_field">#F5BC3E</color>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  SECURITY (OWASP MASVS-NETWORK / CWE-319): enforce TLS for all traffic.
+
+  `cleartextTrafficPermitted="false"` is the platform-level backstop behind
+  android:usesCleartextTraffic="false" in the manifest - any plugin or SDK that
+  attempts a plain-HTTP request fails instead of silently downgrading.
+
+  User-added CA certificates are deliberately NOT trusted. Without this, anyone
+  who can install a profile on the device (or an attacker with brief physical
+  access) can transparently intercept and modify all API traffic, including the
+  JWT in the Authorization header.
+
+  CERTIFICATE PINNING: the <pin-set> block below is commented out because it
+  must be populated with the real SPKI hashes before it is enabled - shipping a
+  wrong or stale pin bricks the app in the field. To enable:
+    1. openssl s_client -connect <api-host>:443 -showcerts </dev/null \
+         | openssl x509 -pubkey -noout \
+         | openssl pkey -pubin -outform der \
+         | openssl dgst -sha256 -binary | openssl enc -base64
+    2. Pin the intermediate CA (not the leaf) so certificate renewal does not
+       break the app, and ALWAYS include a backup pin for your next CA.
+    3. Set an expiration you will actually monitor.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!--
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">YOUR-API-DOMAIN</domain>
+        <pin-set expiration="2027-01-01">
+            <pin digest="SHA-256">PRIMARY_INTERMEDIATE_SPKI_HASH=</pin>
+            <pin digest="SHA-256">BACKUP_INTERMEDIATE_SPKI_HASH=</pin>
+        </pin-set>
+    </domain-config>
+    -->
+</network-security-config>

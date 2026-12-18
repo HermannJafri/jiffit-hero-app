@@ -1,0 +1,19 @@
+name: booking_alert_native
+description: Native Android ringing service for Jiffit booking alerts.
+version: 0.0.1
+publish_to: 'none'
+
+environment:
+  sdk: ^3.11.5
+  flutter: '>=3.24.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.jiffit.booking_alert_native
+        pluginClass: BookingAlertNativePlugin

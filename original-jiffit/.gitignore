@@ -1,0 +1,81 @@
+# Miscellaneous
+*.class
+*.log
+flutter_*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.env
+.env.*
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+*.tsbuildinfo
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+android/.gradle/
+.gradle/
+
+# Local package build caches
+packages/booking_alert_native/android/.gradle/
+
+# Local environment, signing and Firebase client configuration
+!.env.example
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.mobileprovision
+*.sqlite*
+*.db
+*.db-*
+*.apk
+*.aab
+*.ipa
+**/build/
+**/key.properties
+**/local.properties
+**/maps.properties
+**/Secrets.xcconfig
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+*service-account*.json
+*firebase-adminsdk*.json
